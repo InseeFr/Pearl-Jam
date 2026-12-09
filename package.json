@@ -20,7 +20,7 @@
     "postcss": "8.5.25",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
-    "react-router-dom": "^7.18.3",
+    "react-router-dom": "^7.18.7",
     "react-swipeable-views": "^0.14.2",
     "typescript": "^5.9.3"
   },
